@@ -2,11 +2,7 @@
 
 **INFO188 – 2026** · Profesor: Cristóbal A. Navarro
 
-| Integrante | Nombre | Parte a cargo |
-|---|---|---|
-| Integrante 1 | _(completar nombre)_ | Modelo del autómata, condición inicial y programa principal (`main.hs`) |
-| Integrante 2 | _(completar nombre)_ | Regla de Wolfram y dibujo de la fila |
-| Integrante 3 | _(completar nombre)_ | Bordes periódicos, cálculo de una generación (`paso`) y `Makefile` |
+**Integrantes:** Marco Peralta, Erick Lopez y Vicente Paredes 
 
 ## 1. Descripción
 
